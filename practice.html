@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>C#</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="dashboard dashboard--practice">
+<div class="dashboard__app">
+
+  <!-- SIDEBAR -->
+  <aside class="dashboard__sidebar sidebar">
+    <div class="sidebar__brand">
+      <span class="sidebar__logo">C#</span>
+      <!-- <span class="sidebar__title">Fast Start</span> -->
+    </div>
+
+    <nav class="sidebar__nav">
+      <ul class="sidebar__nav-list">
+        <li class="sidebar__nav-item">
+          <a href="./index.html" class="sidebar__nav-link">Dashboard</a>
+        </li>
+        <li class="sidebar__nav-item">
+          <a href="./theory.html" class="sidebar__nav-link">Teoria</a>
+        </li>
+        <li class="sidebar__nav-item sidebar__nav-item--active">
+          <a href="./practice.html" class="sidebar__nav-link">Praktyka</a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- MAIN PRACTICE -->
+  <main class="dashboard__content practice">
+
+    <!-- TASK GROUP -->
+    <section class="practice__group">
+      <h1 class="theory__page-title">Teoria C#</h1>
+
+      <!-- TASK 1 -->
+      <article class="practice-task" data-task-id="block-01">
+        <h3 class="practice-task__title">
+          Wypisz liczby parzyste od 1 do n
+        </h3>
+
+        <textarea class="practice-task__editor"
+                  id="task-block-01-editor"
+                  spellcheck="false"></textarea>
+
+        <div class="practice-task__actions">
+          <button class="practice-task__btn practice-task__btn--run">Sprawdź</button>
+          <button class="practice-task__btn practice-task__btn--hint">Podpowiedź</button>
+        </div>
+
+        <div class="practice-task__result"></div>
+      </article>
+
+      <!-- TASK 2 -->
+      <article class="practice-task" data-task-id="types-01">
+        <h3 class="practice-task__title">
+          Stwórz zmienne opisujące Ciebie i wypisz jedną linią.
+        </h3>
+
+        <textarea class="practice-task__editor"
+                  id="task-types-01-editor"
+                  spellcheck="false"></textarea>
+
+        <div class="practice-task__actions">
+          <button class="practice-task__btn practice-task__btn--run">Sprawdź</button>
+					<button class="practice-task__btn practice-task__btn--hint">Podpowiedź</button>
+        </div>
+
+        <div class="practice-task__result"></div>
+      </article>
+
+      <!-- Додай всі інші задачі так само -->
+    </section>
+  </main>
+</div>
+<script src="./main.js"></script>
+
+</body>
+</html>

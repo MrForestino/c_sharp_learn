@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>C#</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Prism.js -->
+  <link rel="stylesheet"
+        href="https://unpkg.com/prismjs@1.29.0/themes/prism-tomorrow.css" />
+  <script src="https://unpkg.com/prismjs@1.29.0/components/prism-core.min.js" defer></script>
+  <script src="https://unpkg.com/prismjs@1.29.0/components/prism-csharp.min.js" defer></script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="dashboard dashboard--theory">
+<div class="dashboard__app">
+
+  <!-- ГОЛОВНИЙ SIDEBAR (навігація між сторінками) -->
+  <aside class="dashboard__sidebar sidebar">
+    <div class="sidebar__brand">
+      <span class="sidebar__logo">C#</span>
+      <!-- <span class="sidebar__title">Fast Start</span> -->
+    </div>
+
+    <nav class="sidebar__nav">
+      <ul class="sidebar__nav-list">
+        <li class="sidebar__nav-item">
+          <a href="./index.html" class="sidebar__nav-link">Dashboard</a>
+        </li>
+        <li class="sidebar__nav-item sidebar__nav-item--active">
+          <a href="./theory.html" class="sidebar__nav-link">Teoria</a>
+        </li>
+        <li class="sidebar__nav-item">
+          <a href="./practice.html" class="sidebar__nav-link">Praktyka</a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- КОНТЕНТ ТЕОРІЇ -->
+  <main class="dashboard__content theory">
+
+    <!-- ВЕРХНЯ ПАНЕЛЬ -->
+    <header class="theory__topbar">
+      <h1 class="theory__page-title">Teoria C#</h1>
+      <p class="theory__page-subtitle">
+        Kolejność tematów: schemat blokowy → typy i zmienne → operatory →
+        instrukcje warunkowe → pętle → tablice → macierze → metody → klasy.
+      </p>
+    </header>
+
+    <div class="theory__layout">
+      <!-- ЛОКАЛЬНЕ МЕНЮ ТЕМ -->
+      <aside class="theory__nav">
+        <h2 class="theory__nav-title">Tematy</h2>
+        <ol class="theory__nav-list">
+          <li class="theory__nav-item">
+            <a href="#t-schemat" class="theory__nav-link">1. Schemat blokowy</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-types" class="theory__nav-link">2. Typy danych i zmienne</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-operators" class="theory__nav-link">3. Operatory</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-conditionals" class="theory__nav-link">4. Instrukcje warunkowe</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-loops" class="theory__nav-link">5. Pętle</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-arrays" class="theory__nav-link">6. Tablice</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-matrices" class="theory__nav-link">7. Macierze</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-methods" class="theory__nav-link">8. Metody</a>
+          </li>
+          <li class="theory__nav-item">
+            <a href="#t-classes" class="theory__nav-link">9. Klasy</a>
+          </li>
+        </ol>
+      </aside>
+
+      <section class="theory__content">
+
+
+        <article class="theory__topic" id="t-schemat">
+          <h2 class="theory__title">1. Schemat blokowy</h2>
+          <p class="theory__text">
+            Schemat blokowy opisuje logikę programu krok po kroku: start, wejście,
+            obliczenia, warunki, pętle i stop. To „plan”, który łatwo przepisać na kod C#.
+          </p>
+          <ul class="theory__list">
+            <li>blok START / STOP</li>
+            <li>blok wejścia/wyjścia (czytaj / wypisz)</li>
+            <li>blok operacji (obliczenia, przypisania)</li>
+            <li>blok warunkowy (pytanie z gałęziami TAK / NIE)</li>
+            <li>pętle zapisane jako powrót strzałki do wcześniejszego bloku</li>
+          </ul>
+
+          <h3 class="theory__subtitle">Przykład – Narysuj schemat blokowy algorytmu obliczającego sumę n pierwszych liczb naturalnych</h3>
+          <img src="./rys1.png" alt="">
+        </article>
+
+        <article class="theory__topic" id="t-types">
+          <h2 class="theory__title">2. Typy danych i zmienne</h2>
+          <p class="theory__text">
+            Zmienna to „pudełko” na dane. Każda zmienna ma typ – czyli informację,
+            jaki rodzaj wartości może przechowywać.
+          </p>
+
+          <ul class="theory__list">
+            <li><code>int</code> – liczby całkowite</li>
+            <li><code>double</code>, <code>float</code> – liczby z przecinkiem</li>
+            <li><code>bool</code> – prawda/fałsz</li>
+            <li><code>string</code> – tekst</li>
+            <li><code>char</code> – pojedynczy znak</li>
+          </ul>
+
+          <pre class="theory__code"><code class="language-csharp">
+int wiek = 24;
+double wzrost = 1.83;
+bool czyStudent = true;
+string imie = "Andrea";
+
+Console.WriteLine($"Mam {wiek} lat, nazywam się {imie}.");
+          </code></pre>
+        </article>
+
+        <article class="theory__topic" id="t-operators">
+          <h2 class="theory__title">3. Operatory</h2>
+          <p class="theory__text">
+            Operatory pozwalają wykonywać obliczenia, porównania oraz łączyć warunki.
+          </p>
+
+          <ul class="theory__list">
+            <li>arytmetyczne: <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>%</code></li>
+            <li>porównania: <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;=</code> itd.</li>
+            <li>logiczne: <code>&amp;&amp;</code>, <code>||</code>, <code>!</code></li>
+            <li>przypisania: <code>=</code>, <code>+=</code>, <code>-=</code> itd.</li>
+          </ul>
+
+          <pre class="theory__code"><code class="language-csharp">
+int a = 5;
+int b = 2;
+
+int suma = a + b;
+bool wieksza = a > b;
+bool obaDodatnie = (a > 0) && (b > 0);
+
+Console.WriteLine(suma);
+Console.WriteLine(wieksza);
+Console.WriteLine(obaDodatnie);
+          </code></pre>
+        </article>
+        <article class="theory__topic" id="t-conditionals">
+          <h2 class="theory__title">4. Instrukcje warunkowe</h2>
+          <p class="theory__text">
+            Instrukcja warunkowa pozwala wykonać różny kod w zależności od tego,
+            czy warunek jest spełniony.
+          </p>
+
+          <pre class="theory__code"><code class="language-csharp">
+int wynik = 75;
+
+if (wynik >= 90)
+{
+    Console.WriteLine("Ocena: 5");
+}
+else if (wynik >= 70)
+{
+    Console.WriteLine("Ocena: 4");
+}
+else
+{
+    Console.WriteLine("Ocena: 3 lub mniej");
+}
+          </code></pre>
+        </article>
+
+        <article class="theory__topic" id="t-loops">
+          <h2 class="theory__title">5. Pętle</h2>
+          <p class="theory__text">
+            Pętle powtarzają fragment kodu wiele razy. Najczęściej używane:
+            <code>for</code>, <code>while</code>, <code>do...while</code>, <code>foreach</code>.
+          </p>
+
+          <h3 class="theory__subtitle">Przykład – pętla for</h3>
+          <pre class="theory__code"><code class="language-csharp">
+for (int i = 0; i < 5; i++)
+{
+    Console.WriteLine($"i = {i}");
+}
+          </code></pre>
+
+          <h3 class="theory__subtitle">Przykład – pętla while</h3>
+          <pre class="theory__code"><code class="language-csharp">
+int licznik = 1;
+
+while (licznik <= 3)
+{
+    Console.WriteLine(licznik);
+    licznik++;
+}
+          </code></pre>
+        </article>
+
+        <article class="theory__topic" id="t-arrays">
+          <h2 class="theory__title">6. Tablice</h2>
+          <p class="theory__text">
+            Tablica to wiele wartości tego samego typu w jednym miejscu.
+            Elementy indeksujemy od zera.
+          </p>
+
+          <pre class="theory__code"><code class="language-csharp">
+int[] liczby = { 1, 2, 3, 4, 5 };
+
+for (int i = 0; i < liczby.Length; i++)
+{
+    Console.WriteLine(liczby[i]);
+}
+          </code></pre>
+        </article>
+        <article class="theory__topic" id="t-matrices">
+          <h2 class="theory__title">7. Macierze (tablice dwuwymiarowe)</h2>
+          <p class="theory__text">
+            Macierz to tablica z dwoma indeksami: wiersz i kolumna.
+            Idealna do zadań typu „ile jedynek w każdym wierszu”.
+          </p>
+
+          <pre class="theory__code"><code class="language-csharp">
+int[,] macierz =
+{
+    {1, 2, 3, 5, 8},
+    {3, 2, 1, 4, 2},
+    {0, 1, 1, 5, 1}
+};
+
+int wiersze = macierz.GetLength(0);
+int kolumny = macierz.GetLength(1);
+
+for (int i = 0; i < wiersze; i++)
+{
+    int liczbaJedynek = 0;
+
+    for (int j = 0; j < kolumny; j++)
+    {
+        if (macierz[i, j] == 1)
+        {
+            liczbaJedynek++;
+        }
+    }
+
+    Console.WriteLine($"W wierszu {i} jest {liczbaJedynek} jedynek.");
+}
+          </code></pre>
+        </article>
+
+        <article class="theory__topic" id="t-methods">
+          <h2 class="theory__title">8. Metody</h2>
+          <p class="theory__text">
+            Metoda to nazwany fragment kodu, który możesz wywoływać wielokrotnie
+            z różnymi danymi.
+          </p>
+
+          <pre class="theory__code"><code class="language-csharp">
+static int Dodaj(int a, int b)
+{
+    return a + b;
+}
+
+static void Main(string[] args)
+{
+    int wynik = Dodaj(3, 5);
+    Console.WriteLine(wynik);
+}
+          </code></pre>
+
+          <p class="theory__text">
+            Metody mogą również przyjmować tablice i macierze jako parametry
+            i zwracać wynik obliczeń.
+          </p>
+        </article>
+
+        <!-- 9. KLASY -->
+        <article class="theory__topic" id="t-classes">
+          <h2 class="theory__title">9. Klasy</h2>
+          <p class="theory__text">
+            Klasa łączy dane (pola) i zachowanie (metody). Na podstawie klasy
+            tworzysz obiekty.
+          </p>
+
+          <pre class="theory__code"><code class="language-csharp">
+class Student
+{
+    public string Imie;
+    public int Wiek;
+
+    public void PrzedstawSie()
+    {
+        Console.WriteLine($"Cześć, jestem {Imie} i mam {Wiek} lat.");
+    }
+}
+
+static void Main(string[] args)
+{
+    Student s = new Student();
+    s.Imie = "Andrea";
+    s.Wiek = 24;
+    s.PrzedstawSie();
+}
+          </code></pre>
+        </article>
+
+      </section>
+    </div>
+
+  </main>
+</div>
+</body>
+</html>

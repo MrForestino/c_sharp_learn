@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>C#</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="dashboard">
+<div class="dashboard__app">
+
+  <!-- SIDEBAR -->
+  <aside class="dashboard__sidebar sidebar">
+    <div class="sidebar__brand">
+      <span class="sidebar__logo">C#</span>
+      <!-- <span class="sidebar__title">Fast Start</span> -->
+    </div>
+
+    <nav class="sidebar__nav">
+      <ul class="sidebar__nav-list">
+        <li class="sidebar__nav-item sidebar__nav-item--active">
+          <a href="./index.html" class="sidebar__nav-link">Dashboard</a>
+        </li>
+        <li class="sidebar__nav-item">
+          <a href="./theory.html" class="sidebar__nav-link">Teoria</a>
+        </li>
+        <li class="sidebar__nav-item">
+          <a href="./practice.html" class="sidebar__nav-link">Praktyka</a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- MAIN LAYOUT -->
+  <div class="dashboard__layout">
+
+    <!-- TOPBAR -->
+    <header class="dashboard__topbar topbar">
+      <!-- <div class="topbar__search">
+        <input type="search" class="topbar__search-input" placeholder="Szukaj tematu..." />
+      </div> -->
+      <!-- <div class="topbar__user">
+        <span class="topbar__user-name">Vlad</span>
+        <div class="topbar__user-avatar"></div>
+      </div> -->
+    </header>
+
+    <!-- CONTENT -->
+    <main class="dashboard__content content">
+
+      <!-- WELCOME BLOCK -->
+      <section class="content__section welcome">
+        <h1 class="welcome__title">Coś tam na temat C# </h1>
+        <!-- <p class="welcome__subtitle">
+          Ucz się szybko: teoria → praktyka → zadania → progres.
+        </p> -->
+      </section>
+
+      <!-- SHORTCUTS -->
+      <section class="content__section shortcuts">
+        <div class="shortcuts__grid">
+          <a href="./theory.html" class="shortcuts__card">
+            <h3 class="shortcuts__title">Teoria</h3>
+            <p class="shortcuts__desc">Wszystkie tematy krok po kroku.</p>
+          </a>
+
+          <a href="./practice.html" class="shortcuts__card">
+            <h3 class="shortcuts__title">Praktyka</h3>
+            <p class="shortcuts__desc">Zadania z kodem i testy.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- PROGRESS -->
+      <!-- <section class="content__section progress">
+        <h2 class="progress__title">Twój progres</h2>
+        <div class="progress__bar">
+          <div class="progress__fill" style="width: 0%"></div>
+        </div>
+        <p class="progress__value">0 / 9 tematów</p>
+      </section> -->
+
+    </main>
+
+  </div>
+
+</div>
+</body>
+</html>
